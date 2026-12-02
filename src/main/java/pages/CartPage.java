@@ -25,7 +25,8 @@ public class CartPage extends BasePage {
     }
 
     public void removeProduct() {
-        click(removeProductButton);
+        wait.until(ExpectedConditions.elementToBeClickable(removeProductButton))
+                .click();
     }
 
     public boolean isCartEmpty() {
