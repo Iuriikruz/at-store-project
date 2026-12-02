@@ -51,11 +51,6 @@ public class ProductSearchTest extends BaseTest {
 
         cartPage.removeProduct();
 
-        Thread.sleep(2000);
-
-        System.out.println("URL: " + driver.getCurrentUrl());
-        System.out.println("Page text: " + driver.findElement(By.tagName("body")).getText());
-
         assertThat(cartPage.isCartEmpty()).isTrue();
     }
 }
