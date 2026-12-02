@@ -9,7 +9,7 @@ public class CartPage extends BasePage {
 
     private final By productTitle = By.cssSelector("div.uss_title a[title^='Перейти к позиции']");
     private final By productPrice = By.cssSelector("span[id^='basket_item_price_']");
-    private final By removeProductButton = By.cssSelector("img[alt='Удалить из корзины']");
+    private final By removeProductButton = By.cssSelector("a.del_basket_item");
     private final By emptyCartMessage = By.xpath("//p[text()='Ваша корзина пуста']");
 
     public CartPage(WebDriver driver) {
