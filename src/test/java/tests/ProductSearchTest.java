@@ -2,18 +2,19 @@ package tests;
 
 import base.BaseTest;
 import org.junit.jupiter.api.Test;
-import org.openqa.selenium.By;
 import pages.CartPage;
 import pages.HomePage;
 import pages.SearchResultsPage;
 import pages.ProductPage;
+import org.junit.jupiter.api.DisplayName;
 
 import static org.assertj.core.api.AssertionsForClassTypes.assertThat;
 
 public class ProductSearchTest extends BaseTest {
 
+    @DisplayName("Поиск товара и проверка корзины")
     @Test
-    public void searchAndOpenProduct() throws InterruptedException {
+    public void searchAndOpenProduct() {
 
         HomePage homePage = new HomePage(driver);
 
